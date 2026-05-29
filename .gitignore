@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables — NEVER commit these
+.env
+*/.env
+backend/.env
+frontend/.env
+
+# Build output
+frontend/dist/
+dist/
+
+# Database files
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
+npm-debug.log*
+
+# Temp files
+backend_out.txt
+backend_err.txt
+package-lock.json
